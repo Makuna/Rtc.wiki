@@ -1,0 +1,1 @@
++ [When should I set the time on the RTC module versus trust the time it provides?](https://github.com/Makuna/Rtc/wiki/FAQ-%231)
