@@ -1,15 +1,16 @@
-DS3231AlarmOne represents the settings for the alarm one.  It is used to set and retrieve the state of the Alarm one.
+DS3231AlarmOne represents the settings for the alarm one.  It is used to set and retrieve the state of the Alarm one.  
+This alarm can be set to the second while Alarm Two can only be set to the minute.  
 
 
 # Constructors
 
 ### DS3231AlarmOne( uint8_t dayOf, uint8_t hour, uint8_t minute, uint8_t second, DS3231AlarmOneControl controlFlags)  
-Construct a alarm one settings object.  
+Construct an alarm one settings object.  
 _dayOf_ - (1-7) (1-31) day of the week or the day of the month , see flags below
 _hour_ - (0-23) the hour of the day  
 _minute_ - (0-59) the minute of the hour  
 _second_ - (0-59) the second of the minute  
-_controlFlags_ one of the following to control the alarm operation:  
+_controlFlags_ - one of the following to control the alarm operation:  
 DS3231AlarmOneControl_HoursMinutesSecondsDayOfMonthMatch  - a normal monthly calendar alarm  
 DS3231AlarmOneControl_OncePerSecond - triggers every second  
 DS3231AlarmOneControl_SecondsMatch - triggers once a minute when the seconds match  
