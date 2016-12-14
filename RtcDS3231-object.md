@@ -90,11 +90,12 @@ DS3231AlarmFlag_AlarmBoth - a value handy for checking for both
 
 ### void ForceTemperatureCompensationUpdate(bool block)
 This will trigger a temperature compensation update internally to the RTC.  This is used to more accurately keep time.  It is rare that this needed as it already happens automatically about every 64 seconds.  
-_block_ - set to true to not return from this call until the compensation update is finished.
-(see DS3231 documentation)
+_block_ - set to true to not return from this call until the compensation update is finished.  
 
 ### int8_t GetAgingOffset()
-(see DS3231 documentation)
+(see DS3231 documentation)  
+Normal operation to keep the RTC Module within its accuracy specification does not require the user to manipulation the aging offset.
 
 ### void SetAgingOffset(int8_t value)
-(see DS3231 documentation)
+(see DS3231 documentation)  
+Normal operation to keep the RTC Module within its accuracy specification does not require the user to manipulation the aging offset.
