@@ -51,7 +51,7 @@ _enable_ - true to enable the pin, false to disable it
 ### void SetSquareWavePin(DS3231SquareWaveOut pinMode)  
 _piMode_ - the mode to have the SquareWave pin act as.  One of the following values valid.  
 DS3231SquareWavePin_ModeNone - disable the pin  
-DS3231SquareWavePin_ModeBatteryBackup -  
+DS3231SquareWavePin_ModeBatteryBackup -  the pin will trigger when the external power is lower than the battery power
 DS3231SquareWavePin_ModeClock - the pin will trigger at the frequency defined by `SetSquareWavePinClockFrequency()`  
 DS3231SquareWavePin_ModeAlarmOne - the pin will trigger with alarm one  
 DS3231SquareWavePin_ModeAlarmTwo - the pin will trigger with alarm two  
