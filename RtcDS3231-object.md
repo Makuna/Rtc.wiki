@@ -65,19 +65,19 @@ DS3231SquareWaveClock_1kHz - 1024 times per second
 DS3231SquareWaveClock_4kHz - 4096 times a second  
 DS3231SquareWaveClock_8kHz - 8192 times a second  
 
-### void SetAlarmOne(const DS3231AlarmOne& alarm)
+### void SetAlarmOne(const [DS3231AlarmOne](https://github.com/Makuna/Rtc/wiki/RtcDS3231-AlarmOne)& alarm)
 Alarm one allows for setting an alarm that is accurate to the second with various modes.  
 _alarm_ - a structure that defines all the properties to set the alarm one.  
 
-### DS3231AlarmOne GetAlarmOne()
+### [DS3231AlarmOne](https://github.com/Makuna/Rtc/wiki/RtcDS3231-AlarmOne) GetAlarmOne()
 this will get the current settings for alarm one.  
 \<return\>, the structure for the current settings  
 
-### void SetAlarmTwo(const DS3231AlarmTwo& alarm)  
+### void SetAlarmTwo(const [DS3231AlarmTwo](https://github.com/Makuna/Rtc/wiki/RtcDS3231-AlarmTwo)& alarm)  
 Alarm two allows for setting an alarm that is accurate to the minute with various modes.  
 _alarm_ - a structure that defines all the properties to set the alarm two. 
 
-### DS3231AlarmTwo GetAlarmTwo()
+### [DS3231AlarmTwo](https://github.com/Makuna/Rtc/wiki/RtcDS3231-AlarmTwo) GetAlarmTwo()
 this will get the current settings for alarm two.  
 \<return\>, the structure for the current settings  
 
