@@ -89,7 +89,7 @@ DS3231AlarmFlag_Alarm2 - flag value for alarm 2
 DS3231AlarmFlag_AlarmBoth - a value handy for checking for both  
 
 ### void ForceTemperatureCompensationUpdate(bool block)
-This will trigger a temperature compensation update internally to the RTC.  This is used to more accurately keep time.  It is rare that this needed as it already happens automatically periodically.  
+This will trigger a temperature compensation update internally to the RTC.  This is used to more accurately keep time.  It is rare that this needed as it already happens automatically about every 64 seconds.  
 _block_ - set to true to not return from this call until the compensation update is finished.
 (see DS3231 documentation)
 
