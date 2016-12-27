@@ -1,4 +1,4 @@
-### How do I set the time from NTP Server or Epoch time?
+### How do I set the time from NTP Server or with a Epoch time?
 
 The time from a NTP Server is the seconds since Jan 1st, 1900.  
 Epoch time is seconds since Jan 1st, 1970.  
