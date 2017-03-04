@@ -17,4 +17,5 @@ Rtc.SetDateTime(now);
 Now you can use the rest of the standard C time API with the time_t variable;
 
 ## Use a modified version of this library:
-Instead of using this library, use the modified version of this library from here [GitHub/Smz/Arduino-RTCtime](https://github.com/smz/Arduino-RTCtime).  You can find it in the library manager as "**RTCtime by smz**".
+Instead of using this library, you can use the modified version of this library from here [GitHub/Smz/Arduino-RTCtime](https://github.com/smz/Arduino-RTCtime).  You can find it in the library manager as "**RTCtime by smz**".  
+This is very useful when you need to use a library that already uses the standard C time API or write code that needs to be compatible outside the Arduino ecosystem.
