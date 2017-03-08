@@ -37,7 +37,7 @@ Construct the RtcDateTime from the compilation format of date and time
 \<return\>, the seconds
 
 ### uint8_t DayOfWeek() const
-\<return\>, the day of the week
+\<return\>, the day of the week, where the day of the week starts on Sunday with a value of 0.
 
 # Operators
 ### void operator += (uint32_t seconds)
