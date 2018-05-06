@@ -6,7 +6,7 @@ This alarm is can only be configured to the minute.
 
 ### DS3231AlarmOne( uint8_t dayOf, uint8_t hour, uint8_t minute, uint8_t second, DS3231AlarmOneControl controlFlags)  
 Construct an alarm two settings object.  
-_dayOf_ - (0-6) (1-31) day of the week or the day of the month , see flags below 
+_dayOf_ - (0-6) (1-31) day of the week or the day of the month , see flags below  
 _hour_ - (0-23) the hour of the day  
 _minute_ - (0-59) the minute of the hour  
 _second_ - (0-59) the second of the minute  
