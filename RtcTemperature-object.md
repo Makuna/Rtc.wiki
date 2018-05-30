@@ -9,11 +9,12 @@ _degrees_ - whole degrees Celsius
 _fraction_ - 1/100th of degree, the fractional part  
 
 # Methods
-### float AsFloat()  
-\<return\>, the temperature as a float (23.25)  
+### float AsFloatDegC()  
+\<return\>, the temperature as a float (25.25) in Celcius
    
-### int8_t AsWholeDegrees()  
-\<return\>, returns the whole degrees
+### float AsFloatDegF()  
+\<return\>, the temperature as a float (77.45) in Fahrenheit
 
-### uint8_t GetFractional()
-\<return\>, returns the fractional degrees in 1/100th of a degree   
+### float AsCentiDegC()  
+\<return\>, the temperature as a float (2525)
+   
