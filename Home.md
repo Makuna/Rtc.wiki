@@ -14,7 +14,7 @@ This is an Arduino Library that has deep support for Real Time Clock modules.
 Full support including squarewave output pin and memory access
 
 ### DS3231 
-Full support including squarewave output pin and alarms.
+Full support including squarewave output pin and alarms.  Memory access to at24cXX that is often included on modules is also supported through a separate object.
 
 ## [Examples](https://github.com/Makuna/Rtc/wiki/Examples)
 There are several examples that will help you get started.  They range from simple to complex and are always a good reference.
@@ -35,3 +35,6 @@ This object will expose the features of the DS1307 RTC chip including access to 
 
 ## [RtcDS3231 object](https://github.com/Makuna/Rtc/wiki/RtcDS3231-object)
 This object will expose the features of the DS3231 RTC chip including access to the two alarm features.  
+
+## [EepromAT24C32 object](https://github.com/Makuna/Rtc/wiki/EepromAt24c32-object)  
+This object will expose the features of the at24cxx eeprom chip often included on the DS3231 modules.
