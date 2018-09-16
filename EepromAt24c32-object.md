@@ -1,5 +1,4 @@
-EepromAt24c32 object provides access to all the functions of the At24cXX eeprom chip often found on a DS3231 module.  Along with date and time, this also includes setting alarms, retrieving the temperature, enabling the 32 kHz pin, and defining the square wave pin.
-
+EepromAt24c32 object provides access to all the functions of the At24cXX eeprom chip often found on a DS3231 module.  
 # Constructors
 
 ### template\<class T_WIRE_METHOD\> EepromAt24c32(T_WIRE_METHOD& wire, uint8_t addressBits) 
