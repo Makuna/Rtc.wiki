@@ -6,7 +6,7 @@ RtcDS1302 object provides access to all the functions of the DS1302 module.  Alo
 Construct a Rtc object using the provided WIRE method.  
 _T_WIRE_METHOD_ - the typename of the class to use for the wire method.  `ThreeWire` is the normal hardware method class.  
 _wire_ - the instance of the T_WIRE_METHOD to use.  You must define an instance of ThreeWire and pass it in here.  
-Below is an example of how to create an instance of the object using the provided ThreeWire hardware Wire support.  The pins used are arbitrary and defined by the sketch author as there is no hardware support.  
+Below is an example of how to create an instance of the object using the provided ThreeWire software Wire support.  The pins used are arbitrary and defined by the sketch author as there is no hardware support.  
 
 ```
 #include <ThreeWire.h> 
