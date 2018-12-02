@@ -42,7 +42,7 @@ _dt_ - the date and time to set the RTC to.
 \<return\>, the trickle charge settings, a combination of flags from `DS1302TcrResistor`, `DS1302TcrDiodes`, and `DS1302TcrStatus`.  
 
 ### void SetTrickleChargeSettings(uint8_t setting)
-_memoryAddress_ - the settings to use for the trickle charge support.  A combination of flags from `DS1302TcrResistor`, `DS1302TcrDiodes`, and `DS1302TcrStatus`.  
+_setting_ - the settings to use for the trickle charge support.  A combination of flags from `DS1302TcrResistor`, `DS1302TcrDiodes`, and `DS1302TcrStatus`.  
 
 ### void SetMemory(uint8_t memoryAddress, uint8_t value)
 _memoryAddress_ - (0-30) the address within the memory of the RTC to store a value.  
