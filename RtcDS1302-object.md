@@ -21,7 +21,7 @@ RtcDS1302<ThreeWire> Rtc(myWire);
 The normal begin method that should be called within `Setup()`
 
 ### bool GetIsWriteProtected()
-\<return\>, the RTC has been write protected and will fail all calls that will write to it.
+\<return\>, if true the RTC has been write protected and will fail all calls that will write to it.
 
 ### void SetIsWriteProtected(bool isWriteProtected)
 _isWriteProtected_ - sets the RTC to be either write protected or write enabled.
