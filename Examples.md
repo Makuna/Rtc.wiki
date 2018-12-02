@@ -1,5 +1,11 @@
 You can find these examples in the Arduino IDE examples menu under "Rtc by Makuna".
 
+### DS1302 Simple  
+This demonstrates how to set and get the date and time from the device.
+
+### DS1302 Memory  
+This demonstrates how to write and read data from the extended memory of the device.  This memory is retained even after the device has lost power.
+
 ### DS1307 Simple  
 This demonstrates how to set and get the date and time from the device.
 
@@ -17,3 +23,12 @@ This demonstrates how to set the alarms and check when the alarms are triggered.
 
 ### DS3231 Memory  
 This demonstrates how to write and read data from the At24cXX eeprom that is often included on the DS3231 modules.  This memory is retained even after the device has lost power.
+
+### DS3234 Simple  
+This demonstrates how to set and get the date and time from the device.
+
+### DS3234 Alarms  
+This demonstrates how to set the alarms and check when the alarms are triggered.  This includes using the squarewave output to trigger an interrupt.  
+
+### DS3234 Memory  
+This demonstrates how to write and read data from memory on the DS3234 modules.  This memory is retained even after the device has lost power.
