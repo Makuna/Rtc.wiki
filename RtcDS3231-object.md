@@ -26,6 +26,9 @@ RtcDS3231<SoftwareWire> Rtc(myWire);
 ### void Begin()  
 The normal begin method that should be called within `Setup()`
 
+### uint8_t LastError()  
+\<return\>, the error code from the last Wire transaction.  After each method call below, you may check if this return value for an error.  See https://www.arduino.cc/en/Reference/WireEndTransmission for values of this error.  
+
 ### bool IsDateTimeValid()
 \<return\>, the RTC has confidence in the date and time it returns.  If this returns false it usually means the battery is dead or the date and time has never been set.  
 
