@@ -26,6 +26,9 @@ EepromAt24c32<SoftwareWire> RtcEeprom(myWire);
 ### void Begin()  
 The normal begin method that should be called within `Setup()`
 
+### uint8_t LastError()  
+\<return\>, the error code from the last Wire transaction.  After each method call below, you may check if this return value for an error.  See https://www.arduino.cc/en/Reference/WireEndTransmission for values of this error.  
+
 ### void SetMemory(uint16_t memoryAddress, uint8_t value)
 _memoryAddress_ - the address within the memory of the eeprom to store a value.  
 _value_ - the 8 bit value to store.  
