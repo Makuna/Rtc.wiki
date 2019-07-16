@@ -47,4 +47,7 @@ This object will expose the features of the DS1307 RTC chip including access to 
 This object will expose the features of the DS3231 RTC chip including access to the two alarm features.  
 
 ## [EepromAT24C32 object](https://github.com/Makuna/Rtc/wiki/EepromAt24c32-object)  
-This object will expose the features of the at24cxx eeprom chip that is often included on the DS3231 modules.
+This object will expose the features of the at24cxx eeprom chip that is often included on the DS3231 modules.  
+
+## [RtcDS3234 object](https://github.com/Makuna/Rtc/wiki/RtcDS3234-object)
+This object will expose the features of the DS3234 RTC chip including access to the two alarm features.  
