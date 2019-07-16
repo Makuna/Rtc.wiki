@@ -4,12 +4,11 @@ This alarm is can only be configured to the minute.
 
 # Constructors
 
-### DS3231AlarmTwo( uint8_t dayOf, uint8_t hour, uint8_t minute, uint8_t second, DS3231AlarmTwoControl controlFlags)  
+### DS3231AlarmTwo( uint8_t dayOf, uint8_t hour, uint8_t minute, DS3231AlarmTwoControl controlFlags)  
 Construct an alarm two settings object.  
 _dayOf_ - (0-6) (1-31) day of the week or the day of the month , see flags below  
 _hour_ - (0-23) the hour of the day  
-_minute_ - (0-59) the minute of the hour  
-_second_ - (0-59) the second of the minute  
+_minute_ - (0-59) the minute of the hour    
 _controlFlags_ - one of the following to control the alarm operation:  
 DS3231AlarmTwoControl_HoursMinutesDayOfMonthMatch  - a normal monthly calendar alarm  
 DS3231AlarmTwoControl_OncePerMinute - triggers every minute  
