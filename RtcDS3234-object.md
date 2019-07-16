@@ -1,34 +1,24 @@
-(under construction)
-RtcDS3234 object provides access to all the functions of the DS3231 module.  Along with date and time, this also includes setting alarms, retrieving the temperature, enabling the 32 kHz pin, and defining the square wave pin.
+(under construction)  
+RtcDS3234 object provides access to all the functions of the DS3234 module.  Along with date and time, this also includes setting alarms, retrieving the temperature, enabling the 32 kHz pin, and defining the square wave pin.
 
 # Constructors
 
-### template\<class T_WIRE_METHOD\> RtcDS3234(T_WIRE_METHOD& wire) 
+### template\<class T_SPI_METHOD\> RtcDS3234(T_SPI_METHOD& spi) 
 Construct a Rtc object using the provided WIRE method.  
-_T_WIRE_METHOD_ - the typename of the class to use for the wire method.  `TwoWire` is the normal hardware method class.  
-_wire_ - the instance of the T_WIRE_METHOD to use.  `Wire` is the normal hardware instance to use.  
-Below is an example of how to create an instance of the object using the normal Arduino hardware Wire support.  
+_T_SPI_METHOD_ - the typename of the class to use for the wire method.  `SPIClass` is the normal hardware method class.  
+_spi_ - the instance of the T_SPI_METHOD to use.  `SPI` is the normal hardware instance to use.  
+Below is an example of how to create an instance of the object using the normal Arduino hardware SPI support.  
 ```
-#include <Wire.h> 
+#include <SPI.h> 
 #include <RtcDS3234.h>
 
-RtcDS3234<TwoWire> Rtc(Wire);
+RtcDS3234<SPIClass> Rtc(SPI);
 ```
-If you want to use SoftwareWire library, you can replace the above with this and it will work.  
-```
-#include <SoftwareWire.h> 
-#include <RtcDS3234.h>
-
-SoftwareWire myWire(SDA, SCL); // replace with the pins you use
-RtcDS3234<SoftwareWire> Rtc(myWire);
-```
+If you want to use SoftwareWire library, you can replace the class and instance from the above with the one you include.  
 
 # Methods
 ### void Begin()  
 The normal begin method that should be called within `Setup()`
-
-### uint8_t LastError()  
-\<return\>, the error code from the last Wire transaction.  After each method call below, you may check if this return value for an error.  See https://www.arduino.cc/en/Reference/WireEndTransmission for values of this error.  
 
 ### bool IsDateTimeValid()
 \<return\>, the RTC has confidence in the date and time it returns.  If this returns false it usually means the battery is dead or the date and time has never been set.  
@@ -52,7 +42,7 @@ _dt_ - the date and time to set the RTC to.
 This will turn off and on the special pin that will give a pulse at 32kHz rate.  
 _enable_ - true to enable the pin, false to disable it
 
-### void SetSquareWavePin(DS3231SquareWaveOut pinMode)  
+### void SetSquareWavePin(DS3234SquareWavePinMode pinMode)  
 _piMode_ - the mode to have the SquareWave pin act as.  One of the following values valid.  
 DS3234SquareWavePin_ModeNone - disable the pin  
 DS3234SquareWavePin_ModeBatteryBackup -  the pin will trigger when the external power is lower than the battery power  
@@ -61,7 +51,7 @@ DS3234SquareWavePin_ModeAlarmOne - the pin will trigger with alarm one
 DS3234SquareWavePin_ModeAlarmTwo - the pin will trigger with alarm two  
 DS3234SquareWavePin_ModeAlarmBoth - the pin will trigger with either of the alarms  
 
-### void SetSquareWavePinClockFrequency(DS3231SquareWaveClock freq)  
+### void SetSquareWavePinClockFrequency(DS3234SquareWaveClock freq)  
 When the SquareWave pin is enabled for the clock, this method will set at what frequency the pin will pulse.  
 _freq_ - One of the follow is used to control it.  
 DS3234SquareWaveClock_1Hz - one per second  
@@ -102,4 +92,24 @@ Normal operation to keep the RTC Module within its accuracy specification does n
 
 ### void SetAgingOffset(int8_t value)
 (see DS3234 documentation)  
-Normal operation to keep the RTC Module within its accuracy specification does not require the user to manipulation the aging offset.
+Normal operation to keep the RTC Module within its accuracy specification does not require the user to manipulation the aging offset.  
+
+### void SetMemory(uint8_t memoryAddress, uint8_t value)
+_memoryAddress_ - (0-54) the address within the memory of the RTC to store a value.  
+_value_ - the 8 bit value to store.  
+
+### uint8_t GetMemory(uint8_t memoryAddress)
+_memoryAddress_ - the address within the memory of the RTC to retrieve a value.  
+\<return\>, the value of that memory address  
+
+### uint8_t SetMemory(uint8_t memoryAddress, const uint8_t* pValue, uint8_t countBytes)
+_memoryAddress_ - the starting address within the memory of the RTC to copy the following buffer  
+_pValue_ - the pointer to a buffer of bytes  
+_countBytes_ - the number of bytes to copy  
+\<return\>, the number of bytes actually copied.  This maybe smaller than countBytes due to reaching the end of the available memory address.  
+
+### uint8_t GetMemory(uint8_t memoryAddress, uint8_t* pValue, uint8_t countBytes)
+_memoryAddress_ - the starting address within the memory of the RTC to copy from   
+_pValue_ - the pointer to a buffer of bytes to copy into  
+_countBytes_ - the number of bytes to copy  
+\<return\>, the number of bytes actually copied.  This maybe smaller than countBytes due to reaching the end of the available memory address. 
