@@ -41,6 +41,8 @@ _memoryAddress_ - the address within the memory of the eeprom to retrieve a valu
 This method will write within a single page of eeprom.  Pages are 32 bytes (5 bits), so writing past a page boundary will just wrap within the page of the starting memory address.  
     xxxppppp pppaaaaa => p = page #, a = address within the page  
 
+**NOTE:** Wire limits a single transaction to 32 bytes on many platforms.  Due to the EEPROM not supporting sequential writes, this limits a single write to only 30 bytes, two bytes for the address to write to, and the data to write.  
+
 _memoryAddress_ - the starting address within the memory of the eeprom to copy the following buffer  
 _pValue_ - the pointer to a buffer of bytes  
 _countBytes_ - the number of bytes to copy  
