@@ -25,7 +25,7 @@ Construct the RtcDateTime from the compilation format of date and time
 \<return\>, the month
 
 ### uint8_t Day() const
-\<return\>, the month
+\<return\>, the day
 
 ### uint8_t Hour() const
 \<return\>, the hour, in 24 hours format
