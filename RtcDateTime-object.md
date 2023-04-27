@@ -41,7 +41,7 @@ Basic validity test of values.  It does not check time zones or daylight savings
 \<return\>, the seconds
 
 ### uint8_t DayOfWeek() const
-\<return\>, the day of the week, where the day of the week starts on Sunday with a value of 0.  You can use the enum [DayOfWeek](## "enum DayOfWeek
+\<return\>, the day of the week, where the day of the week starts on Sunday with a value of 0.  You can assign it to an enum [DayOfWeek](## "enum DayOfWeek
 {
     DayOfWeek_Sunday = 0,
     DayOfWeek_Monday,
@@ -50,7 +50,7 @@ Basic validity test of values.  It does not check time zones or daylight savings
     DayOfWeek_Thursday,
     DayOfWeek_Friday,
     DayOfWeek_Saturday,
-}")
+}").
 
 # Operators
 ### void operator += (uint32_t seconds)
