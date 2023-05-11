@@ -73,7 +73,7 @@ _secondsSince1970_ - a time value in 64 bit Unix time space.
 ### template \<typename T_LOCALE\> size_t InitWithDateTimeFormatString(const char* format, const char* datetime)
 Initialize the RtcDateTime from a string using the given time format string using the given localization model.  
 _T_LOCALE_ - (defaults to RtcLocaleEnUs) Localization model object, currently only [RtcLocaleEnUs](## "a limited set of time zones in English, spanning across USA from Atlantic Daylight Time to Hawaii–Aleutian Standard Time, but also includes UTC and GMT") or [RtcLocaleEn](## "an extensive set of time zones in English, over 190 spanning across the globe.  May not be accurate but a great set to copy and modify for your localization efforts").  
-_format_ - a string format used to parse the given date time string.  This string is expected to be PROGMEM, so wrap with F().  [See  InitWithDateTimeFormatString Format Details]() for more information on how to assemble one.  
+_format_ - a string format used to parse the given date time string.  This string is expected to be PROGMEM, so wrap with F().  [See  InitWithDateTimeFormatString Format Details](https://github.com/Makuna/Rtc/wiki/InitWithDateTimeFormatString-Format-Details) for more information on how to assemble one.  
 _datetime_ - a string that is parsed using the given format.  
 A simple example supporting a limited number of time-zone abbreviations:  
 ```
