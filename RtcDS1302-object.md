@@ -55,12 +55,12 @@ _memoryAddress_ - (0-30) the address within the memory of the RTC to retrieve a 
 ### uint8_t SetMemory(const uint8_t* pValue, uint8_t countBytes)
 This will always use the starting address of zero due to limitations of the hardware API.  
 _pValue_ - the pointer to a buffer of bytes  
-_countBytes_ - the number of bytes to copy into the RTC memory 
+_countBytes_ - the number of bytes to copy into the RTC memory  
 \<return\>, the number of bytes actually copied.  This maybe smaller than countBytes due to reaching the end of the available memory address.  
 
 ### uint8_t GetMemory(uint8_t* pValue, uint8_t countBytes)
 This will always use the starting address of zero due to limitations of the hardware API.  
 _pValue_ - the pointer to a buffer of bytes to copy into  
-_countBytes_ - the number of bytes to copy from the RTC memory 
+_countBytes_ - the number of bytes to copy from the RTC memory  
 \<return\>, the number of bytes actually copied.  This maybe smaller than countBytes due to reaching the end of the available memory address.  
  
