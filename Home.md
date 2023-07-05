@@ -53,3 +53,6 @@ This object will expose the features of the at24cxx eeprom chip that is often in
 
 ## [RtcDS3234 object](https://github.com/Makuna/Rtc/wiki/RtcDS3234-object)
 This object will expose the features of the DS3234 RTC chip including access to the two alarm features.  
+
+## [AlarmManager object](https://github.com/Makuna/Rtc/wiki/AlarmManager-object)
+This object will manage user defined alarms with specific data and time start and set the repeating period.  
