@@ -34,7 +34,7 @@ For ESP8266, SPI default to MISO = GPIO12 (D6), MOSI = GPIO13 (D7), and CLK = GP
 The RTC devices also require power.  Make sure that VCC is connected to the proper voltage that your device requires.  DS1307 requires 5v while the DS1302, DS3231 and DS3234 can use either 3.3v or 5v.  The GND must be connected to the Arduino GND even if you are not powering the RTC from the Arduino voltage pins.
 
 ## [RtcDateTime object](https://github.com/Makuna/Rtc/wiki/RtcDateTime-object)
-This object will be used to get and set the date and time.  It supports being constructed with various time formats from strings to standard Epoch time formats.  It also supports access to individual date and time value for year, month, day, hour, minute, and seconds.
+This object will be used to get and set the date and time.  It supports being constructed with various time formats from strings to standard NTP and UNIX time formats.  It also supports read only access to individual date and time value for year, month, day, hour, minute, and seconds.
 
 ## [RtcTemperature object](https://github.com/Makuna/Rtc/wiki/RtcTemperature-object)
 This object will be used to get the temperature from the RTC module if it supports it.    
