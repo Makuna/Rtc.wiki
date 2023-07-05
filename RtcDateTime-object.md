@@ -167,13 +167,18 @@ This allows for signed seconds to be added with a RtcDateTime.
 
 # Methods
 ### uint32_t TotalSeconds() const
-\<return\>, the total seconds since 1/1/2000.  This is not UNIX time. 
+\<return\>, the total seconds since 1/1/2000.  This is not UNIX nor NTP time. 
  
 ### uint64_t TotalSeconds64() const;
-\<return\>, the total seconds since 1/1/2000.  This is not UNIX time.
+\<return\>, the total seconds since 1/1/2000.  This is not UNIX nor NTP time.
 
 ### uint16_t TotalDays() const
 \<return\>, the total days since 1/1/2000.  
+
+### RtcDateTime NextDayOfWeek(uint8_t dayOfWeek) const
+Calculate the next day from this object that falls on the given day of week provided.  
+\<dayOfWeek\>, the day of the week, starts on Sunday with a value of 0.  You can use enum DayOfWeek.  
+\<return\>, the RtcDateTime calculated.  If this objects day of the week is the same as the given day of the week, it will return a copy of this object.  
 
 ### uint32_t Unix32Time() const
 \<return\>, a Unix time value.
@@ -186,3 +191,10 @@ This allows for signed seconds to be added with a RtcDateTime.
 
 ### uint64_t Ntp64Time() const
 \<return\>, a NTP time value.
+
+# Static Methods
+### static uint8_t DaysInMonth(uint16_t year, uint8_t month)  
+\<return\>, the number of days in the month of the given year.  It does account for leap years.  
+
+### static bool IsLeapYear(uint16_t year)
+\<return\>, true if the given year is a leap year.  
