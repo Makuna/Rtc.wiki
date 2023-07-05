@@ -1,5 +1,9 @@
 You can find these examples in the Arduino IDE examples menu under "Rtc by Makuna".
 
+### Alarm Manager
+This demonstrates how to use the AlarmManager to setup alarm for specific date and time and set how they repeat.  Support for single fire, hourly, daily, weekly, monthly, yearly, and custom repeating periods with a minimum of 60 seconds.   
+Does not require a RTC module but does require some trusted accurate source to initialize it and for long term time keeping.  As it uses the CPU timing keep a software "RTC" running, the timing is usually not very accurate over periods of more than a few hours so Sync'ing regularly from a trusted source is recommended.
+
 ### DS1302 Simple  
 This demonstrates how to set and get the date and time from the device.
 
