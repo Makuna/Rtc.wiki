@@ -1,4 +1,4 @@
-RtcTemperature represents the temperature one object.  It is used to retrieve the temperature
+RtcTemperature represents the temperature one object.  It is used to retrieve the temperature.
 
 
 # Constructors
