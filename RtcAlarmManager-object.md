@@ -65,7 +65,7 @@ _period_ - the period of time the alarm should repeat at.  The [enum AlarmPeriod
     AlarmPeriod_Daily,
     AlarmPeriod_Hourly
 }") can be used to define common periods, or any value above 60 representing seconds.  
-\<return\>, if positive it will be the id of the alarm that be used in the callback to track when it is triggered.  Note that the first time this is successfully called, it will always return 0, then the second time will be 1.  If you do not delete and create alarms, you can assume the ids.  Otherwise an error has happened the value can be compared to the [enum AlarmAddError](##
+\<return\>, if positive it will be the id of the alarm that is used in the callback and other methods that represents this alarm.  Note that the first time this is successfully called, it will always return 0, then the second time will be 1.  If you do not delete and create alarms, you can assume the ids.  Otherwise an error has happened the value can be compared to the [enum AlarmAddError](##
 "enum AlarmAddError
 {
     AlarmAddError_PeriodInvalid = -4,
@@ -73,6 +73,22 @@ _period_ - the period of time the alarm should repeat at.  The [enum AlarmPeriod
     AlarmAddError_TimeInvalid,
     AlarmAddError_CountExceeded,
 }").
+
+```
+    // add an alarm to sync time from rtc at a regular interval,
+    // due to CPU timing variance, the Alarms time can get off over
+    // time, so this alarm will trigger a resync every 20 minutes 
+    idAlarmSync = Alarms.AddAlarm(now, 20 * c_MinuteAsSeconds); // every 20 minutes
+
+    // add a daily alarm at 5:30am
+    RtcDateTime working(now.Year(), now.Month(), now.Day(), 5, 30, 0);
+    idAlarmDaily = Alarms.AddAlarm(working, AlarmPeriod_Daily);
+
+    // add a weekly alarm for Saturday at 7:30am
+    working = RtcDateTime(now.Year(), now.Month(), now.Day(), 7, 30, 0);
+    working = working.NextDayOfWeek(DayOfWeek_Saturday);
+    idAlarmWeekly = Alarms.AddAlarm(working, AlarmPeriod_Weekly);
+```
 
 ### void RemoveAlarm(uint8_t id)
 This will remove a previously added alarm.  It will free its use for the next call to AddAlarm().  
