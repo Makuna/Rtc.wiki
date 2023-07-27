@@ -24,13 +24,19 @@ Full support including squarewave output pin and alarms.  Memory access to at24c
 ### DS3234
 Full support including squarewave output pin, alarms, and memory access.
 
+### PCF8563 / BM8563
+Full support including squarewave output pin, alarm, and timer.
+
 ## [Examples](https://github.com/Makuna/Rtc/wiki/Examples)
 There are several examples that will help you get started.  They range from simple to complex and are always a good reference.
 
 ## Connecting the Devices
 The RTC devices expose either i2c, SPI, or a ThreeWire interface.  I2c uses two digital connections labeled SDA and SCL.  SPI uses four digital connections labeled MISO, MOSI, CLK, CS (SS).  ThreeWire uses three digital connections labeled SCLK(CLK), IO (DAT), CE (RST). These need to be connected to the PINs exposed by your Arduino board labeled the same way.  This varies from board to board so you will need to consult the [Arduino reference documents](https://www.arduino.cc/en/reference/wire) for which pins are the SDA and SCL.  
+
 For ESP8266, I2C default to SDA = GPIO04 (D2) and SCL = GPIO05 (D1); but check with your specific board.  
+
 For ESP8266, SPI default to MISO = GPIO12 (D6), MOSI = GPIO13 (D7), and CLK = GPIO14 (D5); with CS (SS) set to any open pin; but check with your specific board.  
+
 The RTC devices also require power.  Make sure that VCC is connected to the proper voltage that your device requires.  DS1307 requires 5v while the DS1302, DS3231 and DS3234 can use either 3.3v or 5v.  The GND must be connected to the Arduino GND even if you are not powering the RTC from the Arduino voltage pins.
 
 ## [RtcDateTime object](https://github.com/Makuna/Rtc/wiki/RtcDateTime-object)
@@ -54,5 +60,8 @@ This object will expose the features of the at24cxx eeprom chip that is often in
 ## [RtcDS3234 object](https://github.com/Makuna/Rtc/wiki/RtcDS3234-object)
 This object will expose the features of the DS3234 RTC chip including access to the two alarm features.  
 
+## [RtcPCF8563 object](https://github.com/Makuna/Rtc/wiki/RtcPCF8563-object)
+This object will expose the features of the PCF8563/BM8563 RTC chip including access to the alarm and timer features.  
+
 ## [RtcAlarmManager object](https://github.com/Makuna/Rtc/wiki/RtcAlarmManager-object)
-This object will manage user defined alarms with specific data and time start and set the repeating period.  
+This object will manage user defined alarms with specific date and time start with a repeating period.  It also manages a software RTC on the microcontroller.
