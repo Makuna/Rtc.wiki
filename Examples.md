@@ -35,3 +35,9 @@ This demonstrates how to set the alarms and check when the alarms are triggered.
 
 ### DS3234 Memory  
 This demonstrates how to write and read data from memory on the DS3234 modules.  This memory is retained even after the device has lost power.
+
+### PCF8563 Simple  
+This demonstrates how to set and get the date and time from the device.
+
+### PCF8563 Alarms  
+This demonstrates how to set the alarm and timer; and check when they are triggered.  This includes using the INT pin output to trigger an interrupt.  
