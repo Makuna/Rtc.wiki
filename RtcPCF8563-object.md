@@ -45,7 +45,7 @@ _dt_ - the date and time to set the RTC to.
 \<return\>, the current date and time in the RTC.  
 
 ### void SetSquareWavePin(PCF8563SquareWavePinMode pinMode)  
-_piMode_ - the frequency to have the SquareWave pin pulse as.  One of the following values valid.  
+_piMode_ - the frequency to have the SquareWave pin pulse as.  One of the following values:    
 * PCF8563SquareWavePinMode_None - disable the pin  
 * PCF8563SquareWavePinMode_32kHz -  32768 times per second  
 * PCF8563SquareWavePinMode_1kHz - 1024 times per second  
