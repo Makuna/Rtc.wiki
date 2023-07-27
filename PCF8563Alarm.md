@@ -2,11 +2,7 @@ PCF8563Alarm is used to set the properties of the alarm.
 
 # Constructors
 
-### PCF8563Alarm(uint8_t dayOfMonth,
-        uint8_t hour,
-        uint8_t minute,
-        uint8_t dayOfWeek,
-        uint8_t controlFlags)  
+### PCF8563Alarm(uint8_t dayOfMonth, uint8_t hour, uint8_t minute, uint8_t dayOfWeek, uint8_t controlFlags)  
 Construct an alarm settings object.  
 _dayOfMonth_ - (1-31) the day of the month to match  
 _hour_ - (1-24) the hour of the day to match  
