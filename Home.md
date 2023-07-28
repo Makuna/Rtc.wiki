@@ -21,6 +21,9 @@ Full support including squarewave output pin and memory access
 ### DS3231 
 Full support including squarewave output pin and alarms.  Memory access to at24cXX that is often included on modules is also supported through a separate object.
 
+### DS3232 
+Full support including squarewave output pin, alarms, and SRAM memory access.
+
 ### DS3234
 Full support including squarewave output pin, alarms, and memory access.
 
@@ -56,6 +59,9 @@ This object will expose the features of the DS3231 RTC chip including access to 
 
 ## [EepromAT24C32 object](https://github.com/Makuna/Rtc/wiki/EepromAt24c32-object)  
 This object will expose the features of the at24cxx eeprom chip that is often included on the DS3231 modules.  
+
+## [RtcDS3232 object](https://github.com/Makuna/Rtc/wiki/RtcDS3232-object)
+This object will expose the features of the DS3232 RTC chip including access to the two alarm features and SRAM memory.  
 
 ## [RtcDS3234 object](https://github.com/Makuna/Rtc/wiki/RtcDS3234-object)
 This object will expose the features of the DS3234 RTC chip including access to the two alarm features.  
