@@ -66,7 +66,7 @@ _secondsSince1900_ - a time value in 64 bit NTP time space.
 Initialize the RtcDateTime from a Unix time uint32_t.  
 _secondsSince1970_ - a time value in 32 bit Unix time space.
 
-### void InitWithUnix32Time(uint32_t secondsSince1970)
+### void InitWithUnix64Time(uint64_t secondsSince1970)
 Initialize the RtcDateTime from a Unix time uint64_t.  
 _secondsSince1970_ - a time value in 64 bit Unix time space.
 
