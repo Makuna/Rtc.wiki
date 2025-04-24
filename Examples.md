@@ -1,5 +1,8 @@
 ### RTC3231 Simple (tested on ESP8266)
 ```
+// SDA = GPIO04 (D2)
+// SCL = GPIO05 (D1)
+
 #include <Wire.h>       //I2C Lib
 #include <RtcDS3231.h>  //RTC Lib
 
